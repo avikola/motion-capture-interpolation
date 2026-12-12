@@ -3,3 +3,13 @@ IDE-starter/VS2017/Debug/
 IDE-starter/VS2017/interpolate/Debug/
 IDE-starter/VS2017/mocapPlayer/Debug/
 IDE-starter/VS2017/.vs
+
+# IDE files
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
